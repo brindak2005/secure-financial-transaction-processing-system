@@ -1,8 +1,8 @@
 # Day 3 Log — Transaction API + Validation
 
 ## What I built
-- Created a TransactionRequest model with strict input validation
-- Implemented POST /api/transactions endpoint
+- Created a Transaction Request model with strict input validation
+- Implemented POST/api/transactions endpoint
 - Verified valid requests succeed and invalid requests are rejected (HTTP 400)
 
 ## Proof
